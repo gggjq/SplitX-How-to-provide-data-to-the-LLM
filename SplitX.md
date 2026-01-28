@@ -1,0 +1,1 @@
+# SplitX: How to provide data to the LLM
